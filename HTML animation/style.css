@@ -1,0 +1,82 @@
+body{
+    margin:0;
+}
+.contain{
+    width: 100%;
+    height: 800px;
+    background-color: rgb(0, 0, 0);
+}
+.contain div{
+    position: absolute;
+    height: 100px;
+    width: 100px;
+    background-color: rgb(255, 0, 0);
+}
+.contain div:nth-child(1){
+    top:0%;
+    left:10%;
+    animation: flint 5s infinite linear;
+}
+.contain div:nth-child(2){
+    top:0%;
+    left:20%;
+    animation: flint 3s infinite linear;
+    
+}
+
+.contain div:nth-child(3){
+    top:0%;
+    left:30%;
+    animation: flint 4s infinite linear;
+}
+.contain div:nth-child(4){
+    top:0%;
+    left:40%;
+    animation: flint 7s infinite linear;
+    
+}
+
+.contain div:nth-child(5){
+    top:0%;
+    left:50%;
+    animation: flint 6s infinite linear;
+}
+.contain div:nth-child(6){
+    top:0%;
+    left:60%;
+    animation: flint 2s infinite linear;
+    
+}
+
+.contain div:nth-child(7){
+    top:0%;
+    left:70%;
+    animation: flint 3s infinite linear;
+}
+.contain div:nth-child(8){
+    top:0%;
+    left:80%;
+    animation: flint 5s infinite linear;
+    
+}
+.contain div:nth-child(9){
+    top:0%;
+    left:90%;
+    animation: flint 8s infinite linear;
+}
+.contain div:nth-child(10){
+    top:0%;
+    left:100%;
+    animation: flint 2s infinite linear;
+    
+}
+@keyframes flint{
+    0%{
+        transform: translateY(0px) scale(0.2) rotate(0deg);
+
+    }
+    100%{
+        transform: translateY(800px) scale(1) rotate(360deg);
+
+    }
+}
